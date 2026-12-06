@@ -43,7 +43,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // 2. Barrierefreiheits-Umschalter (Schriftgröße & Hoher Kontrast)
+  // 2. Barrierefreiheits-Umschalter (Schriftgröße & Ultra-Kontrast)
   const toggleFontBtn = document.getElementById("toggle-font");
   const toggleContrastBtn = document.getElementById("toggle-contrast");
 
@@ -56,7 +56,7 @@ document.addEventListener("DOMContentLoaded", () => {
   toggleContrastBtn.addEventListener("click", () => {
     const active = document.body.classList.toggle("high-contrast");
     toggleContrastBtn.setAttribute("aria-pressed", String(active));
-    showStatus(active ? "Hochkontrast-Modus aktiviert." : "Standard-Farbschema aktiviert.");
+    showStatus(active ? "Ultra-Kontrast-Modus (Schwarz/Weiß/Gelb) aktiviert." : "Standard-Studio-Theme aktiviert.");
   });
 
   // 3. Interaktiver Web Audio API Synthesizer (Aufgabe 2: Audio ohne fremde Medien)
@@ -162,9 +162,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const finalTotal = subtotal * (1 - discountPercent / 100);
     cartTotalEl.textContent =
-      discountPercent > 0
-        ? `${formatEuro(finalTotal)} (inkl. ${discountPercent}% Studentenrabatt)`
-        : formatEuro(finalTotal);
+        discountPercent > 0
+            ? `${formatEuro(finalTotal)} (inkl. ${discountPercent}% Studentenrabatt)`
+            : formatEuro(finalTotal);
 
     checkoutBtn.disabled = false;
   }
