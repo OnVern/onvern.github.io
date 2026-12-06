@@ -1,7 +1,3 @@
-// =========================================================
-// BeatForge Webshop – JavaScript (Navigation, Warenkorb, Audio-Demo)
-// =========================================================
-
 document.addEventListener("DOMContentLoaded", () => {
   const liveStatus = document.getElementById("live-status");
 
@@ -10,7 +6,7 @@ document.addEventListener("DOMContentLoaded", () => {
     liveStatus.classList.add("visible");
   }
 
-  // 1. Navigation zwischen den Sektionen (Single-Page-Ansicht)
+  /* Navigation */
   const navButtons = document.querySelectorAll(".nav-btn, .link-btn");
   const sections = document.querySelectorAll(".page-section");
 
@@ -43,7 +39,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // 2. Barrierefreiheits-Umschalter (Schriftgröße & Ultra-Kontrast)
+  /* Barrierefreiheit (Schriftgröße & Kontrast) */
   const toggleFontBtn = document.getElementById("toggle-font");
   const toggleContrastBtn = document.getElementById("toggle-contrast");
 
@@ -56,10 +52,10 @@ document.addEventListener("DOMContentLoaded", () => {
   toggleContrastBtn.addEventListener("click", () => {
     const active = document.body.classList.toggle("high-contrast");
     toggleContrastBtn.setAttribute("aria-pressed", String(active));
-    showStatus(active ? "Ultra-Kontrast-Modus (Schwarz/Weiß/Gelb) aktiviert." : "Standard-Studio-Theme aktiviert.");
+    showStatus(active ? "Ultra-Kontrast-Modus aktiviert." : "Standard-Ansicht aktiviert.");
   });
 
-  // 3. Interaktiver Web Audio API Synthesizer (Aufgabe 2: Audio ohne fremde Medien)
+  /* Web Audio Synthesizer Demo */
   let audioCtx = null;
   let beatInterval = null;
   const playSynthBtn = document.getElementById("play-synth-btn");
@@ -86,7 +82,7 @@ document.addEventListener("DOMContentLoaded", () => {
       audioCtx = new AudioContextClass();
     }
 
-    const notes = [261.63, 329.63, 392.0, 523.25]; // C4, E4, G4, C5
+    const notes = [261.63, 329.63, 392.0, 523.25];
     let step = 0;
 
     function playStep() {
@@ -112,7 +108,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   stopSynthBtn.addEventListener("click", stopBeat);
 
-  // 4. Warenkorb & Mock-Checkout
+  /* Warenkorb */
   let cart = [];
   let discountPercent = 0;
 
@@ -141,7 +137,7 @@ document.addEventListener("DOMContentLoaded", () => {
     cart.forEach((item, index) => {
       subtotal += item.price;
       const li = document.createElement("li");
-      li.textContent = `${item.name} – ${formatEuro(item.price)} `;
+      li.textContent = `${item.name} - ${formatEuro(item.price)} `;
 
       const removeBtn = document.createElement("button");
       removeBtn.type = "button";
@@ -160,7 +156,7 @@ document.addEventListener("DOMContentLoaded", () => {
     cartItemsEl.innerHTML = "";
     cartItemsEl.appendChild(list);
 
-    const finalTotal = subtotal * (1 - discountPercent / 100);
+    const finalTotal = Math.round(subtotal * (1 - discountPercent / 100) * 100) / 100;
     cartTotalEl.textContent =
         discountPercent > 0
             ? `${formatEuro(finalTotal)} (inkl. ${discountPercent}% Studentenrabatt)`
@@ -175,7 +171,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const price = parseFloat(btn.dataset.price);
       cart.push({ name, price });
       renderCart();
-      showStatus(`„${name}“ wurde dem Warenkorb hinzugefügt.`);
+      showStatus(`"${name}" wurde dem Warenkorb hinzugefügt.`);
     });
   });
 
@@ -184,7 +180,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (code === "STUDENT20") {
       discountPercent = 20;
       renderCart();
-      showStatus("Studenten-Rabattcode STUDENT20 (20 %) erfolgreich angewendet!");
+      showStatus("Studenten-Rabattcode STUDENT20 (20 %) wurde angewendet.");
     } else {
       discountPercent = 0;
       renderCart();
@@ -201,13 +197,13 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   checkoutBtn.addEventListener("click", () => {
-    showStatus("Vielen Dank! Ihre Demo-Bestellung für BeatForge wurde erfolgreich simuliert. Die Lizenzschlüssel wurden an Ihre E-Mail gesendet.");
+    showStatus("Danke! Ihre Demo-Bestellung für BeatForge wurde erfolgreich simuliert.");
     cart = [];
     discountPercent = 0;
     renderCart();
   });
 
-  // 5. Kontaktformular-Validierung (Aufgabe 6)
+  /* Kontaktformular */
   const contactForm = document.getElementById("contact-form");
   contactForm.addEventListener("submit", (e) => {
     e.preventDefault();
@@ -220,11 +216,11 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
-    showStatus(`Danke ${name}! Ihre Nachricht wurde im Demo-Modus erfolgreich übermittelt.`);
+    showStatus(`Danke ${name}! Ihre Nachricht wurde im Demo-Modus übermittelt.`);
     contactForm.reset();
   });
 
-  // 6. Cookie-Banner (Aufgabe 5)
+  /* Cookie-Hinweis */
   const cookieBanner = document.getElementById("cookie-banner");
   const cookieAcceptAll = document.getElementById("cookie-accept-all");
   const cookieEssential = document.getElementById("cookie-essential");
@@ -237,13 +233,13 @@ document.addEventListener("DOMContentLoaded", () => {
   cookieAcceptAll.addEventListener("click", () => {
     localStorage.setItem("beatforge_cookie_consent", "all");
     cookieBanner.hidden = true;
-    showStatus("Cookie-Einstellung gespeichert: Alle Cookies (inkl. Demo-Analyse) akzeptiert.");
+    showStatus("Cookie-Einstellung gespeichert: Alle Cookies akzeptiert.");
   });
 
   cookieEssential.addEventListener("click", () => {
     localStorage.setItem("beatforge_cookie_consent", "essential");
     cookieBanner.hidden = true;
-    showStatus("Cookie-Einstellung gespeichert: Nur technisch notwendige Speicherfunktionen aktiv.");
+    showStatus("Cookie-Einstellung gespeichert: Nur notwendige Speicherfunktionen aktiv.");
   });
 
   reopenCookieBtn.addEventListener("click", () => {

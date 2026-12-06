@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BeatForge Studio – Musiksoftware für Studierende & Einsteiger</title>
+  <title>BeatForge Studio - Musiksoftware für Studierende & Einsteiger</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,8 +12,8 @@
 <header class="site-header">
   <div class="container header-inner">
     <div class="brand-area">
-      <!-- Positionsmarke: Equalizer-Icon oben links an der Wortmarke -->
-      <svg class="brand-pos-mark" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="BeatForge Positionsmarke: Drei leuchtende Equalizer-Balken">
+      <!-- Positionsmarke: Equalizer-Icon fix oben links am Header -->
+      <svg class="brand-pos-mark" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="BeatForge Positionsmarke: Drei orangefarbene Equalizer-Balken">
         <rect x="2" y="2" width="32" height="32" rx="6" fill="#FF6A1A"/>
         <rect x="8" y="16" width="4.5" height="12" rx="1" fill="#0B0E14"/>
         <rect x="15.75" y="9" width="4.5" height="19" rx="1" fill="#0B0E14"/>
@@ -21,7 +21,7 @@
       </svg>
       <div>
         <span class="brand-name">BEATFORGE</span>
-        <span class="brand-tagline">Studenten-Start-up aus Wien &bull; Audio-Software</span>
+        <span class="brand-tagline">Studenten-Start-up aus Wien | Audio-Software</span>
       </div>
     </div>
 
@@ -47,30 +47,26 @@
 </header>
 
 <main id="main-content" class="container" tabindex="-1">
-  <!-- Statusmeldung für Screenreader & Nutzerfeedback -->
   <div id="live-status" class="status-banner" role="status" aria-live="polite"></div>
 
-  <!-- =========================================================
-       SEKTION 1: WEBSHOP & AUFGABE 0 (VORBEREITUNG)
-       ========================================================= -->
+  <!-- Sektion 1: Webshop & Vorbereitung -->
   <section id="sec-shop" class="page-section active" aria-labelledby="heading-shop">
     <div class="hero-strip">
-      <span class="hero-kicker">&#9835; STUDIO-POWER FÜR DEINEN LAPTOP</span>
-      <h1 id="heading-shop">BeatForge DAW 1.0 – Musikproduktion leicht gemacht</h1>
+      <span class="hero-kicker">&#9835; MUSIKPRODUKTION AM EIGENEN LAPTOP</span>
+      <h1 id="heading-shop">BeatForge DAW 1.0 - Musik machen ohne Studio-Ballast</h1>
       <p class="lead">
-        Eine kompakte Digital Audio Workstation (DAW), entwickelt von Studierenden in Wien für Einsteiger, Hobby-Musiker:innen und Podcaster.
+        Wir bauen BeatForge, weil uns bestehende Musikprogramme zum Einstieg zu kompliziert und zu teuer waren - entwickelt direkt von unserem Team in Wien.
       </p>
     </div>
 
-    <!-- Aufgabe 0: Steckbrief (Produkt, Unternehmen, Geschäftsmodell) -->
     <div class="info-grid">
       <article class="box">
         <h2>1. Das Softwareprodukt</h2>
         <ul>
           <li><strong>Produktname:</strong> BeatForge DAW 1.0</li>
-          <li><strong>Kategorie:</strong> Musikproduktions- &amp; Audio-Software (Desktop)</li>
+          <li><strong>Kategorie:</strong> Digital Audio Workstation (Desktop-Software für Windows/macOS)</li>
           <li><strong>Funktionen:</strong> 16-Spur-Sequenzer, eingebauter Synthesizer, Drum-Machine, WAV/MP3-Export und Echtzeit-Effekte (Hall, Delay, EQ).</li>
-          <li><strong>Zielgruppe:</strong> Musik-Einsteiger, Studierende, Content-Creator und Indie-Produzenten ohne teures Studio-Equipment.</li>
+          <li><strong>Zielgruppe:</strong> Einsteiger, Studierende, Podcaster und Hobby-Produzenten, die direkt am Laptop Beats bauen wollen.</li>
         </ul>
       </article>
 
@@ -79,23 +75,21 @@
         <ul>
           <li><strong>Firmenname:</strong> SoundCraft Tech OG</li>
           <li><strong>Standort:</strong> Favoritenstraße 45/12, 1040 Wien, Österreich</li>
-          <li><strong>Mitarbeiter:</strong> 3 Gründer (Informatik- &amp; Tontechnik-Studierende)</li>
-          <li><strong>Geschäftsmodell:</strong> Freemium + Einmalverkauf (Perpetual License) &amp; optionales Pro-Abo für Cloud-Samples.</li>
+          <li><strong>Team:</strong> 3 Gründer (Studierende der Informatik, Medientechnik und des Wirtschaftsrechts)</li>
+          <li><strong>Geschäftsmodell:</strong> Freemium-Basisversion + Einmalkauf (Dauerlizenz) + optionales Cloud-Sample-Abo.</li>
         </ul>
       </article>
     </div>
 
-    <!-- Medien-Integration (Aufgabe 2: Eigene SVG-Grafik, Audio-Demo via Web Audio API) -->
     <article class="box media-box" aria-labelledby="heading-demo">
-      <h2 id="heading-demo">Interaktive Vorschau &amp; Klangprobe</h2>
-      <p>Teste direkt im Browser unser Interface-Schema (eigene Vektorgrafik) sowie einen synthetisierten Demo-Beat ohne externe Audiodateien:</p>
+      <h2 id="heading-demo">Vorschau &amp; Klangprobe im Browser</h2>
+      <p>Hier siehst du unser Sequenzer-Layout als Vektorgrafik sowie eine kleine Klangprobe aus unserer eingebauten Browser-Synth-Engine:</p>
 
       <div class="demo-layout">
-        <!-- Eigenerstellte SVG-Grafik -->
         <figure class="svg-figure">
           <svg width="100%" height="148" viewBox="0 0 420 148" role="img" aria-labelledby="svg-title svg-desc">
             <title id="svg-title">Schematische Darstellung des BeatForge Sequenzers</title>
-            <desc id="svg-desc">Vier Tonspuren mit kontrastreichen MIDI- und Audio-Blöcken auf tiefschwarzem Studio-Hintergrund.</desc>
+            <desc id="svg-desc">Vier Tonspuren mit kontrastreichen MIDI- und Audio-Blöcken auf dunklem Studio-Hintergrund.</desc>
             <rect x="0" y="0" width="420" height="148" rx="6" fill="#07090D" stroke="#2D3748" stroke-width="2"/>
             <text x="14" y="28" fill="#F8FAFC" font-size="12" font-weight="bold" font-family="sans-serif">Spur 1: Kick Drum</text>
             <rect x="135" y="14" width="58" height="20" rx="3" fill="#00E5FF"/>
@@ -114,10 +108,9 @@
             <text x="14" y="124" fill="#F8FAFC" font-size="12" font-weight="bold" font-family="sans-serif">Spur 4: Vocals</text>
             <rect x="203" y="110" width="194" height="20" rx="3" fill="#F472B6"/>
           </svg>
-          <figcaption>Abb. 1: Eigenerstellte Vektorgrafik der 4-Spur-Ansicht (CC BY 4.0, SoundCraft Tech OG).</figcaption>
+          <figcaption>Abb. 1: Eigene SVG-Grafik der 4-Spur-Ansicht (CC BY 4.0, SoundCraft Tech OG).</figcaption>
         </figure>
 
-        <!-- Web Audio API Synthesizer Demo -->
         <div class="audio-demo-box">
           <h3>Klangbeispiel (Web Audio Synthesizer)</h3>
           <p>Spielt eine kurze 4-Ton-Sequenz direkt über die Browser-Audio-Engine ab:</p>
@@ -130,13 +123,12 @@
       </div>
     </article>
 
-    <!-- Preismodelle & Warenkorb -->
-    <h2 id="heading-plans">Editionen &amp; Preise (Geschäftsmodell)</h2>
+    <h2 id="heading-plans">Editionen &amp; Preise</h2>
     <div class="pricing-grid">
       <article class="box price-card">
         <h3>BeatForge Free (Freemium)</h3>
         <p class="price">0,00 &euro;</p>
-        <p>Ideal zum Ausprobieren für Studierende:</p>
+        <p>Zum Testen und für erste Skizzen:</p>
         <ul>
           <li>Bis zu 4 Audio-/MIDI-Spuren</li>
           <li>Basis-Synthesizer &amp; Drum-Kit</li>
@@ -149,11 +141,11 @@
         <span class="badge">Beliebt bei Studierenden</span>
         <h3>BeatForge Standard (Einmalkauf)</h3>
         <p class="price">29,90 &euro; <span class="price-sub">einmalig</span></p>
-        <p>Volle Lizenz ohne laufende Kosten:</p>
+        <p>Einmal zahlen, dauerhaft nutzen:</p>
         <ul>
           <li>Unbegrenzte Audio- &amp; MIDI-Spuren</li>
           <li>Alle Effekte, Synthesizer &amp; Mastering-Tools</li>
-          <li>Kommerzielle Nutzung erlaubt</li>
+          <li>Kommerzielle Veröffentlichung erlaubt</li>
         </ul>
         <button type="button" class="btn-primary add-to-cart" data-name="BeatForge Standard (Einmallizenz)" data-price="29.90">In den Warenkorb</button>
       </article>
@@ -161,19 +153,18 @@
       <article class="box price-card">
         <h3>BeatForge Pro Cloud (Abo)</h3>
         <p class="price">4,99 &euro; <span class="price-sub">/ Monat</span></p>
-        <p>Inklusive monatlicher Sample-Packs:</p>
+        <p>Mit monatlichen Sample-Packs &amp; Cloud-Backup:</p>
         <ul>
-          <li>Alle Standard-Funktionen</li>
-          <li>500+ lizenzfreie Loops &amp; Samples</li>
+          <li>Alle Funktionen der Standard-Version</li>
+          <li>500+ lizenzfreie Loops &amp; One-Shots</li>
           <li>Monatlich kündbar</li>
         </ul>
         <button type="button" class="btn-secondary add-to-cart" data-name="BeatForge Pro Cloud (Monatsabo)" data-price="4.99">In den Warenkorb</button>
       </article>
     </div>
 
-    <!-- Warenkorb & Mock-Checkout -->
     <article class="box cart-box" aria-labelledby="heading-cart">
-      <h2 id="heading-cart">Warenkorb (Mock-Checkout)</h2>
+      <h2 id="heading-cart">Warenkorb (Test-Checkout)</h2>
       <div id="cart-items">
         <p>Ihr Warenkorb ist aktuell leer.</p>
       </div>
@@ -192,40 +183,38 @@
     </article>
   </section>
 
-  <!-- =========================================================
-       SEKTION 2: ABOUT US & MARKENRECHT (AUFGABE 3)
-       ========================================================= -->
+  <!-- Sektion 2: Über uns & Markenrecht -->
   <section id="sec-about" class="page-section" aria-labelledby="heading-about" hidden>
     <h1 id="heading-about">Über uns &amp; Markenstrategie</h1>
     <p>
-      Wir sind drei Studierende aus Wien (Informatik, Medientechnik und Wirtschaftsrecht) und haben die <strong>SoundCraft Tech OG</strong> gegründet, weil bestehende Musikprogramme für Einsteiger oft zu teuer und überladen sind.
+      Wir sind drei Studierende aus Wien und haben die <strong>SoundCraft Tech OG</strong> gegründet, um eine übersichtliche und leistbare DAW für Einsteiger auf den Markt zu bringen.
     </p>
 
     <h2>Unsere drei unterschiedlichen Markenformen</h2>
     <p>
-      Um Verwechslungen auszuschließen und ein klares Markenprofil aufzubauen, haben wir bewusst <strong>drei unterschiedliche Markenformen</strong> (keine redundante Kombination aus Wort- und Wortbildmarke) entworfen und im Vorfeld über <em>EUIPO eSearch</em> sowie <em>TMview</em> auf Kollisionen geprüft:
+      Für einen klaren Wiedererkennungswert ohne redundante Überschneidungen haben wir <strong>drei eigenständige Markenformen</strong> entwickelt und vorab über <em>EUIPO eSearch</em> sowie <em>TMview</em> auf mögliche Kollisionen geprüft:
     </p>
 
     <div class="trademark-grid">
       <article class="box">
-        <h3>1. Wortmarke: „BEATFORGE“</h3>
+        <h3>1. Wortmarke: "BEATFORGE"</h3>
         <p><strong>Markenform:</strong> Reine Wortmarke (in Standard-Großbuchstaben).</p>
-        <p><strong>Bedeutung:</strong> Kombination aus „Beat“ (Rhythmus/Musik) und „Forge“ (Schmiede) – steht für das handwerkliche Erschaffen eigener Musikstücke.</p>
-        <p><strong>Abgrenzung:</strong> Eine Recherche in <em>EUIPO eSearch</em> ergab keine identischen Einträge in der Musiksoftware-Branche.</p>
+        <p><strong>Bedeutung:</strong> Zusammengesetzt aus "Beat" (Rhythmus) und "Forge" (Schmiede) - steht für das gezielte Zusammenbauen eigener Tracks.</p>
+        <p><strong>Abgrenzung:</strong> Unsere Recherche in <em>EUIPO eSearch</em> und <em>TMview</em> ergab keine identischen Marken in den relevanten Software-Klassen.</p>
       </article>
 
       <article class="box">
         <h3>2. Konturlose Farbmarke: Studio-Orange (#FF6A1A)</h3>
         <p><strong>Markenform:</strong> Abstrakte, konturlose Farbmarke (RGB 255, 106, 26).</p>
-        <p><strong>Bedeutung:</strong> Symbolisiert kreative Energie, Wärme analoger Verstärker und maximale Lesbarkeit auf dunklen Studio-Oberflächen.</p>
-        <p><strong>Abgrenzung:</strong> Während Wettbewerber oft kühle Blautöne nutzen, besetzt unser leuchtendes Studio-Orange eine eigenständige visuelle Nische.</p>
+        <p><strong>Bedeutung:</strong> Sorgt für starken Kontrast auf dunklen Studio-Oberflächen und hebt zentrale Bedienelemente wie Aufnahme- oder Play-Buttons hervor.</p>
+        <p><strong>Abgrenzung:</strong> Während viele bekannte DAWs auf kühle Blau- oder Grautöne setzen, grenzt sich dieser exakte Orangeton deutlich ab.</p>
       </article>
 
       <article class="box">
-        <h3>3. Positionsmarke: „Equalizer-Eckzeichen“</h3>
-        <p><strong>Markenform:</strong> Positionsmarke (Anbringung eines quadratischen 3-Balken-Equalizers stets oben links am Produktfenster bzw. Logo).</p>
-        <p><strong>Bedeutung:</strong> Signalisiert sofort die Audio-Funktionalität und dient als einheitlicher Ankerpunkt auf allen Benutzeroberflächen.</p>
-        <p><strong>Form- &amp; Positionswahl:</strong> Die fixe Platzierung an der linken oberen Ecke unterscheidet sich deutlich von zentrierten App-Icons.</p>
+        <h3>3. Positionsmarke: "Equalizer-Eckzeichen"</h3>
+        <p><strong>Markenform:</strong> Positionsmarke (unveränderliche Platzierung eines 3-Balken-Equalizer-Quadrats ausschließlich an der linken oberen Ecke des Programmfensters bzw. Headers).</p>
+        <p><strong>Bedeutung:</strong> Kennzeichnet die Audio-Anwendung als festen visuellen Ankerpunkt unabhängig von der Bildschirm- oder Fenstergröße.</p>
+        <p><strong>Abgrenzung:</strong> Nicht das Symbol allein, sondern die zwingende Positionierung oben links am Fensterrand macht die Unterscheidungskraft aus.</p>
       </article>
     </div>
 
@@ -248,78 +237,72 @@
         <tr>
           <td><strong>Klasse 41</strong></td>
           <td>Ausbildung &amp; Unterhaltung</td>
-          <td>Bereitstellung von Online-Tutorials zur Musikproduktion, Lernmaterialien und Workshops für Studierende.</td>
+          <td>Online-Tutorials zur Musikproduktion, Lernunterlagen und Einsteiger-Workshops für Studierende.</td>
         </tr>
         <tr>
           <td><strong>Klasse 42</strong></td>
           <td>Softwareentwicklung &amp; SaaS</td>
-          <td>Bereitstellung von Cloud-Speicher für Musikprojekte (BeatForge Pro Cloud), Software-Updates und technischer Support.</td>
+          <td>Cloud-Speicher für Musikprojekte (BeatForge Pro Cloud), Software-Updates und technischer Support.</td>
         </tr>
         </tbody>
       </table>
     </article>
   </section>
 
-  <!-- =========================================================
-       SEKTION 3: LIZENZVERTRAG / EULA (AUFGABE 4)
-       ========================================================= -->
+  <!-- Sektion 3: Lizenz (EULA) -->
   <section id="sec-license" class="page-section" aria-labelledby="heading-license" hidden>
     <h1 id="heading-license">Endbenutzer-Lizenzvertrag (EULA)</h1>
-    <p>Stand: Wintersemester 2026 &bull; SoundCraft Tech OG</p>
+    <p>Stand: Wintersemester 2026 | SoundCraft Tech OG</p>
 
     <article class="box">
       <h2>1. Eingeräumte Nutzungsrechte (Rechte des Käufers)</h2>
       <ul>
-        <li><strong>Einfaches Nutzungsrecht:</strong> Mit vollständiger Bezahlung (bzw. Download der Free-Version) erwirbt der Kunde ein nicht-ausschließliches, zeitlich unbegrenztes (bei Einmalkauf) bzw. auf die Abolaufzeit beschränktes Recht, die Software auf bis zu <strong>zwei eigenen Endgeräten</strong> zu installieren und zu nutzen.</li>
-        <li><strong>Rechte an erstellten Musikwerken:</strong> Alle mit BeatForge komponierten, aufgenommenen und exportierten Musikstücke gehören vollständig dem Nutzer und dürfen – ab der Standard-Edition – auch kommerziell veröffentlicht und monetarisiert werden.</li>
+        <li><strong>Einfaches Nutzungsrecht:</strong> Mit vollständiger Bezahlung (bzw. Download der Free-Version) erhält der Kunde ein nicht-ausschließliches, zeitlich unbegrenztes (bei Einmalkauf) bzw. auf die Abolaufzeit beschränktes Recht, die Software auf bis zu <strong>zwei eigenen Endgeräten</strong> zu installieren und zu nutzen.</li>
+        <li><strong>Rechte an erstellten Musikwerken:</strong> Alle mit BeatForge komponierten, aufgenommenen und exportierten Musikstücke gehören vollständig dem Nutzer und dürfen ab der Standard-Edition auch kommerziell veröffentlicht und verwertet werden.</li>
       </ul>
 
       <h2>2. Vorbehaltene Rechte (Rechte des Unternehmens)</h2>
       <ul>
-        <li>Alle Urheber-, Marken- und Leistungsschutzrechte am Programmcode, der Benutzeroberfläche, den mitgelieferten Synthesizer-Algorithmen sowie den vorinstallierten Demo-Samples verbleiben ausschließlich bei der <strong>SoundCraft Tech OG</strong>.</li>
-        <li>Dem Nutzer ist es untersagt, die Software zu dekompilieren (Reverse Engineering), zu vermieten, unterzulizenzieren oder ohne Zustimmung öffentlich zum Download anzubieten (zwingende gesetzliche Ausnahmen nach § 40e UrhG bleiben unberührt).</li>
+        <li>Alle Urheber-, Marken- und Leistungsschutzrechte am Programmcode, der Benutzeroberfläche, den Synthesizer-Algorithmen sowie den mitgelieferten Demo-Samples verbleiben ausschließlich bei der <strong>SoundCraft Tech OG</strong>.</li>
+        <li>Eine Dekompilierung (Reverse Engineering), Vermietung, Unterlizenzierung oder öffentliche Weitergabe der Installationsdateien ist untersagt (zwingende gesetzliche Ausnahmen nach &sect; 40e UrhG bleiben unberührt).</li>
       </ul>
 
       <h2>3. Haftungsbeschränkung &amp; Gewährleistung</h2>
       <ul>
-        <li>Die Software wird nach dem aktuellen Stand der Technik entwickelt; eine völlig fehlerfreie Funktion auf jeder denkbaren Hardware-Kombination kann jedoch nicht garantiert werden.</li>
-        <li><strong>Haftungsausschluss bei leichter Fahrlässigkeit:</strong> Die SoundCraft Tech OG haftet gegenüber Unternehmern sowie für leichte Fahrlässigkeit – ausgenommen bei Personenschäden und Ansprüchen nach dem Produkthaftungsgesetz (PHG) – nicht für entgangenen Gewinn, Datenverlust (z. B. nicht gesicherte Projektdateien) oder indirekte Folgeschäden.</li>
+        <li>Die Software wird sorgfältig getestet; eine unterbrechungsfreie Funktion auf jeder denkbaren Hardware- und Treiberkombination kann jedoch nicht garantiert werden.</li>
+        <li><strong>Haftungsausschluss bei leichter Fahrlässigkeit:</strong> Die SoundCraft Tech OG haftet gegenüber Unternehmern sowie für leichte Fahrlässigkeit - ausgenommen bei Personenschäden und Ansprüchen nach dem Produkthaftungsgesetz (PHG) - nicht für entgangenen Gewinn, Datenverlust (z. B. nicht gesicherte Projektdateien) oder indirekte Folgeschäden.</li>
         <li>Nutzern wird empfohlen, regelmäßige Sicherungskopien ihrer Audio-Projekte anzulegen.</li>
       </ul>
     </article>
   </section>
 
-  <!-- =========================================================
-       SEKTION 4: BARRIEREFREIHEITSERKLÄRUNG (AUFGABE 1)
-       ========================================================= -->
+  <!-- Sektion 4: Barrierefreiheit -->
   <section id="sec-accessibility" class="page-section" aria-labelledby="heading-accessibility" hidden>
     <h1 id="heading-accessibility">Erklärung zur Barrierefreiheit (WCAG 2.2 AA)</h1>
     <article class="box">
       <p>
-        Die <strong>SoundCraft Tech OG</strong> ist bemüht, ihren Webshop im Einklang mit den Web Content Accessibility Guidelines (<strong>WCAG 2.2 Konformitätsstufe AA</strong>) sowie dem österreichischen Barrierefreiheitsgesetz (BaFG) barrierefrei zugänglich zu machen.
+        Die <strong>SoundCraft Tech OG</strong> gestaltet diesen Webshop im Einklang mit den Web Content Accessibility Guidelines (<strong>WCAG 2.2 Stufe AA</strong>) sowie dem österreichischen Barrierefreiheitsgesetz (BaFG) barrierefrei zugänglich.
       </p>
 
       <h2>Umgesetzte Maßnahmen</h2>
       <ul>
-        <li><strong>Kontrastverhältnisse:</strong> Das dunkle Studio-Farbschema (<code>#0B0E14</code>) kombiniert helle Textfarben (<code>#F8FAFC</code>) und leuchtende Akzente (<code>#FF6A1A</code> / <code>#00E5FF</code>) mit Kontrastwerten von deutlich über 7:1 (AAA-Niveau). Zusätzlich steht oben rechts ein reiner Schwarz-Weiß-Gelb-Modus („Ultra-Kontrast“) bereit.</li>
-        <li><strong>Tastaturbedienbarkeit &amp; Fokus:</strong> Sämtliche Navigationselemente, Buttons und Formulare sind vollständig per Tastatur (Tab / Enter / Leertaste) bedienbar und verfügen über einen deutlich sichtbaren Fokus-Rahmen (<code>outline: 3px solid #00E5FF</code>) sowie einen Skip-Link.</li>
-        <li><strong>Semantisches HTML &amp; ARIA:</strong> Klare Überschriftenhierarchie (<code>h1</code>–<code>h3</code>), verknüpfte Formular-Labels, Alternativtexte für Grafiken und eine <code>aria-live</code>-Statusregion für Warenkorb- und Audio-Meldungen.</li>
-        <li><strong>Skalierbare Typografie:</strong> Relative Schriftgrößen (<code>rem</code>) und eine integrierte Umschaltfunktion für vergrößerte Darstellung.</li>
+        <li><strong>Kontrastverhältnisse:</strong> Das dunkle Studio-Farbschema (<code>#0B0E14</code>) kombiniert helle Textfarben (<code>#F8FAFC</code>) und kontrastreiche Akzente (<code>#FF6A1A</code> / <code>#00E5FF</code>) mit Kontrastwerten über 7:1. Über den Button "Ultra-Kontrast" lässt sich zusätzlich ein reiner Schwarz-Weiß-Gelb-Modus aktivieren.</li>
+        <li><strong>Tastaturbedienbarkeit &amp; Fokus:</strong> Alle Navigationselemente, Buttons und Formulare sind per Tastatur (Tab / Enter / Leertaste) erreichbar, besitzen einen sichtbaren Fokus-Rahmen (<code>outline: 3px solid #00E5FF</code>) und einen Skip-Link zum Hauptinhalt.</li>
+        <li><strong>Semantisches HTML &amp; ARIA:</strong> Logische Überschriftenstruktur (<code>h1</code> bis <code>h3</code>), verknüpfte Formular-Labels, Alternativtexte für Grafiken und eine <code>aria-live</code>-Region für Statusmeldungen.</li>
+        <li><strong>Skalierbare Schrift:</strong> Relative Schriftgrößen (<code>rem</code>) sowie ein eigener Umschalter für vergrößerte Schrift.</li>
       </ul>
 
       <h2>Prüfung &amp; Feedback</h2>
       <p>
-        Die Seite wurde mittels automatisierter Prüftools (<strong>WAVE</strong> und <strong>axe DevTools</strong>) sowie manueller Tastatur-Navigation getestet. Sollten dennoch Barrieren auftreten, kontaktieren Sie uns bitte unter <a href="mailto:barrierefreiheit@soundcraft-demo.at">barrierefreiheit@soundcraft-demo.at</a>.
+        Die Umsetzung wurde mit automatisierten Prüftools (<strong>WAVE</strong> und <strong>axe DevTools</strong>) sowie per Tastatur-Navigation kontrolliert. Hinweise zu Barrieren nehmen wir unter <a href="mailto:barrierefreiheit@soundcraft-demo.at">barrierefreiheit@soundcraft-demo.at</a> entgegen.
       </p>
     </article>
   </section>
 
-  <!-- =========================================================
-       SEKTION 5: URHEBERRECHT & MEDIENNACHWEISE (AUFGABE 2)
-       ========================================================= -->
+  <!-- Sektion 5: Urheberrecht & Medien -->
   <section id="sec-copyright" class="page-section" aria-labelledby="heading-copyright" hidden>
     <h1 id="heading-copyright">Urheberrecht &amp; Medienverzeichnis</h1>
-    <p>Alle in diesem Webshop verwendeten Medienarten wurden rechtssicher erstellt oder lizenziert:</p>
+    <p>Dokumentation aller im Webshop eingebundenen Medienarten und der zugehörigen Verwertungsrechte:</p>
 
     <article class="box">
       <table class="data-table">
@@ -327,7 +310,7 @@
         <tr>
           <th>Medienart</th>
           <th>Bezeichnung / Einsatzort</th>
-          <th>Urheber &amp; Lizenz / Verwertungsrechte</th>
+          <th>Urheber, Lizenz &amp; Verwertungsrechte</th>
         </tr>
         </thead>
         <tbody>
@@ -339,12 +322,12 @@
         <tr>
           <td><strong>Audio / Sound</strong></td>
           <td>Interaktiver Demo-Synthesizer (Web Audio API Klangbeispiel)</td>
-          <td>Echtzeit-Klangsynthese mittels standardisierter Browser-API (Oszillator-Wellenformen); keine fremden Tonaufnahmen oder geschützten Samples verwendet.</td>
+          <td>Bewusster Verzicht auf externe CC-Audiodateien (wie von Wikimedia Commons); stattdessen Echtzeit-Klangsynthese per standardisierter Browser-API (Oszillator-Wellenformen), komplett frei von Rechten Dritter.</td>
         </tr>
         <tr>
           <td><strong>Schriftarten</strong></td>
-          <td>System-UI Sans-Serif &amp; Monospace</td>
-          <td>Nutzung lokaler Betriebssystem-Schriftarten (<code>system-ui, Arial, sans-serif</code>) – lizenzfrei, ohne externe Google-Fonts-Serverabfragen.</td>
+          <td>System-UI Sans-Serif</td>
+          <td>Lokale Betriebssystem-Schriftarten (<code>system-ui, Arial, sans-serif</code>) - lizenzfrei und ohne externe Serverabfragen.</td>
         </tr>
         <tr>
           <td><strong>Texte &amp; Code</strong></td>
@@ -356,9 +339,7 @@
     </article>
   </section>
 
-  <!-- =========================================================
-       SEKTION 6: DATENSCHUTZERKLÄRUNG (AUFGABE 5)
-       ========================================================= -->
+  <!-- Sektion 6: Datenschutz -->
   <section id="sec-privacy" class="page-section" aria-labelledby="heading-privacy" hidden>
     <h1 id="heading-privacy">Datenschutzerklärung (DSGVO)</h1>
     <article class="box">
@@ -367,26 +348,23 @@
 
       <h2>2. Verarbeitungsprozesse im Webshop</h2>
       <ul>
-        <li><strong>Bestellabwicklung &amp; Warenkorb:</strong> Beim Hinzufügen von Produkten werden Ihre Auswahl und Rabattcodes temporär im lokalen Arbeitsspeicher (JavaScript-State) verarbeitet (Art. 6 Abs. 1 lit. b DSGVO – Vertragserfüllung).</li>
-        <li><strong>Kontaktformular:</strong> Wenn Sie uns per Formular kontaktieren, werden Name, E-Mail-Adresse und Nachrichtentext ausschließlich zur Bearbeitung Ihrer Anfrage verarbeitet (Art. 6 Abs. 1 lit. b DSGVO) und nach Abschluss gelöscht.</li>
-        <li><strong>Cookies &amp; lokale Speicherung:</strong> Diese Website verwendet ausschließlich technisch notwendige Speichermechanismen (z. B. zur Speicherung Ihrer Cookie-Auswahl im <code>localStorage</code>). Optionale Analyse-Cookies (gemocktes Reichweiten-Tracking) werden nur nach ausdrücklicher Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) aktiviert.</li>
+        <li><strong>Warenkorb &amp; Bestellprozess:</strong> Produktauswahl und Rabattcodes werden ausschließlich temporär im lokalen Arbeitsspeicher des Browsers verarbeitet (Art. 6 Abs. 1 lit. b DSGVO - vorvertragliche Maßnahmen / Vertragserfüllung).</li>
+        <li><strong>Kontaktformular:</strong> Eingegebene Daten (Name, E-Mail-Adresse, Nachricht) werden nur zur Bearbeitung Ihrer Anfrage verwendet (Art. 6 Abs. 1 lit. b DSGVO) und danach gelöscht.</li>
+        <li><strong>Cookies &amp; lokale Speicherung:</strong> Technisch notwendig wird lediglich Ihre Cookie-Auswahl im <code>localStorage</code> gespeichert. Optionale Analyse-Cookies (gemocktes Reichweiten-Tracking) werden nur nach aktiver Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) gesetzt.</li>
       </ul>
 
       <h2>3. Ihre Rechte als betroffene Person</h2>
-      <p>Ihnen stehen gemäß DSGVO die Rechte auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) sowie Widerspruch (Art. 21) zu. Zudem besteht ein Beschwerderecht bei der Österreichischen Datenschutzbehörde (Barichgasse 40–42, 1030 Wien).</p>
+      <p>Ihnen stehen gemäß DSGVO die Rechte auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) sowie Widerspruch (Art. 21) zu. Zudem besteht ein Beschwerderecht bei der Österreichischen Datenschutzbehörde (Barichgasse 40-42, 1030 Wien).</p>
 
       <button type="button" id="reopen-cookie-btn" class="btn-secondary">Cookie-Einstellungen anpassen</button>
     </article>
   </section>
 
-  <!-- =========================================================
-       SEKTION 7: KONTAKT & IMPRESSUM (AUFGABE 6)
-       ========================================================= -->
+  <!-- Sektion 7: Kontakt & Impressum -->
   <section id="sec-contact" class="page-section" aria-labelledby="heading-contact" hidden>
     <h1 id="heading-contact">Kontakt &amp; Impressum</h1>
 
     <div class="info-grid">
-      <!-- Kontaktformular -->
       <article class="box">
         <h2>Kontaktformular</h2>
         <form id="contact-form" novalidate>
@@ -414,18 +392,17 @@
         </form>
       </article>
 
-      <!-- Impressum nach § 24 MedienG & § 5 ECG -->
       <article class="box">
         <h2>Impressum (Offenlegung gemäß &sect; 24 MedienG &amp; &sect; 5 ECG)</h2>
-        <p><strong>Medieninhaber &amp; Diensteanbieter:</strong><br>
+        <p><strong>Medieninhaber, Hersteller &amp; Diensteanbieter:</strong><br>
           SoundCraft Tech OG<br>
           Favoritenstraße 45/12<br>
-          1040 Wien, Österreich</p>
+          1040 Wien, Österreich (Verlags- und Herstellungsort: Wien)</p>
 
         <p><strong>Unternehmensgegenstand:</strong><br>
           Entwicklung und Vertrieb von Musikproduktions- und Audiosoftware.</p>
 
-        <p><strong>Vertretungsbefugte Gesellschafter:</strong><br>
+        <p><strong>Unbeschränkt haftende &amp; vertretungsbefugte Gesellschafter (Beteiligung zu je 1/3):</strong><br>
           Lukas Weber, Hannah Gruber, Amir Kovac</p>
 
         <p><strong>Kontaktdaten:</strong><br>
@@ -448,22 +425,21 @@
 
 <footer class="site-footer">
   <div class="container footer-inner">
-    <p>&copy; 2026 SoundCraft Tech OG (Wien) &bull; BeatForge DAW Webshop</p>
+    <p>&copy; 2026 SoundCraft Tech OG (Wien) | BeatForge DAW Webshop</p>
     <p>
-      <button type="button" class="link-btn" data-target="accessibility">Barrierefreiheit (WCAG 2.2 AA)</button> &bull;
-      <button type="button" class="link-btn" data-target="license">Lizenz</button> &bull;
-      <button type="button" class="link-btn" data-target="privacy">Datenschutz</button> &bull;
+      <button type="button" class="link-btn" data-target="accessibility">Barrierefreiheit (WCAG 2.2 AA)</button> |
+      <button type="button" class="link-btn" data-target="license">Lizenz</button> |
+      <button type="button" class="link-btn" data-target="privacy">Datenschutz</button> |
       <button type="button" class="link-btn" data-target="contact">Impressum</button>
     </p>
   </div>
 </footer>
 
-<!-- Cookie-Banner (Aufgabe 5) -->
 <div id="cookie-banner" class="cookie-banner" role="dialog" aria-labelledby="cookie-title" hidden>
   <div class="container cookie-inner">
     <div>
       <strong id="cookie-title">Datenschutz- &amp; Cookie-Hinweis</strong>
-      <p>Wir nutzen technisch notwendige Speicherfunktionen für den Warenkorb sowie optionale Analyse-Cookies (Demo). Details finden Sie in unserer Datenschutzerklärung.</p>
+      <p>Wir nutzen technisch notwendige Speicherfunktionen für den Warenkorb sowie optionale Analyse-Cookies (Demo). Details stehen in der Datenschutzerklärung.</p>
     </div>
     <div class="button-row">
       <button type="button" id="cookie-accept-all" class="btn-primary">Alle akzeptieren</button>
